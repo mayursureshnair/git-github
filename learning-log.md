@@ -15,7 +15,10 @@ I'm learning Git and version control to track my work.
 - Branches let you experiment without affecting the main project
 - You can merge branches back together when ready
 
----- Practicing Git on 20/10/2026 ----
+---- 20/10/2026 ----
 echo "Hey there...!"
 echo "I made a branch called Trial"
 echo "Making changes in the trial branch"
+
+---- 21/12/2026 ----
+echo "Merging to main branch"
