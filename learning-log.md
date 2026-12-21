@@ -23,3 +23,4 @@ echo "Making changes in the trial branch"
 ---- 21/12/2026 ----
 echo "Merging to main branch through GitHub UI"
 echo "Merging to main branch through IDE, then pushing main to GitHub"
+echo "Deleted the branches after merging"
